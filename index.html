@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Salaar ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#000,#3b0a45);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+.container{
+padding:30px;
+}
+
+input{
+padding:12px;
+width:260px;
+border:none;
+border-radius:10px;
+font-size:18px;
+margin-top:20px;
+}
+
+button{
+padding:12px 25px;
+border:none;
+border-radius:10px;
+background:#ff4d88;
+color:white;
+font-size:18px;
+margin-top:20px;
+cursor:pointer;
+}
+
+#main{
+display:none;
+animation:fade 2s;
+}
+
+img{
+width:250px;
+border-radius:20px;
+margin:15px;
+box-shadow:0 0 20px pink;
+}
+
+video{
+width:300px;
+border-radius:15px;
+margin:20px;
+}
+
+.message{
+background:rgba(255,255,255,.1);
+padding:20px;
+margin:30px;
+border-radius:20px;
+font-size:20px;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container" id="login">
+
+<h1>🔐 Birthday Surprise</h1>
+
+<p>Enter Password</p>
+
+<input type="password" id="pass">
+
+<br>
+
+<button onclick="check()">Open Surprise ❤️</button>
+
+</div>
+
+<div id="main" class="container">
+
+<h1>🎂 Happy Birthday Salaar ❤️</h1>
+
+<h2>✨ Many Many Happy Returns Of The Day ✨</h2>
+
+<div class="message">
+
+<h2>Your Message ❤️</h2>
+
+<p>
+Yahan tum apna message baad mein likh lena.
+</p>
+
+</div>19 Sep 2007<h2>📸 Photos</h2>
+
+<img src="photo1.jpg">
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+
+<h2>🎥 Videos</h2>
+
+<video controls>
+<source src="video1.mp4" type="video/mp4">
+</video>
+
+<video controls>
+<source src="video2.mp4" type="video/mp4">
+</video>
+
+<video controls>
+<source src="video3.mp4" type="video/mp4">
+</video>
+
+<video controls>
+<source src="video4.mp4" type="video/mp4">
+</video>
+
+</div>
+
+<script>
+
+function check(){
+
+let password=document.getElementById("pass").value;
+
+if(password=="19 Sep 2007"){
+
+document.getElementById("login").style.display="none";
+
+document.getElementById("main").style.display="block";
+
+}else{
+
+alert("Wrong Password ❤️");
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
